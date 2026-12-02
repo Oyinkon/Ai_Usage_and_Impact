@@ -40,6 +40,3 @@ This project explores how students and working professionals adopt generative AI
 * **AI Tool & Purpose Comparisons:** Visualizes platform popularity alongside primary use cases so visitors can compare academic vs. workplace behavior at a glance.
 * **Income & Demographic Breakdowns:** Charts average monthly income across professions and education tiers to highlight economic patterns.
 
-
-ploratory_data_analysis.sql` to reproduce the summary statistics and breakdowns.
-4. **View the Dashboard:** Download `powerbi/ai_usage_dashboard.pbix` and open it in Power BI Desktop to interact with the report.
