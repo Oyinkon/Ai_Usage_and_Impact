@@ -34,24 +34,15 @@ The goal is to understand how AI adoption differs between students and professio
 
 ## Repository Structure
 
-```text
-Ai_Usage_and_Impact/
-│
-├── README.md
-│
-├── sql/
-│   ├── 01_data_cleaning.sql
-│   └── sql/
-│       └── 02_exploratory_data_analysis.sql
-│
-├── powerbi/
-│   └── ai_usage_and_impact.pbix
-│
-└── visuals/
-    └── dashboard_overview.png.png
-```
+Explore the project files below:
 
----
+| Project Component | Description | Link |
+|---|---|---|
+| SQL Data Cleaning | Data cleaning and preparation queries | [View SQL Script](sql/01_data_cleaning.sql) |
+| SQL Exploratory Analysis | Exploratory data analysis queries | [View SQL Analysis](sql/sql/02_exploratory_data_analysis.sql) |
+| Power BI Dashboard | Interactive Power BI report | [View Dashboard File](powerbi/ai_usage_and_impact.pbix) |
+| Dashboard Preview | Screenshot of the completed dashboard | [View Dashboard Image](visuals/dashboard_overview.png.png) |
+
 
 ## Data Cleaning & Analysis
 
