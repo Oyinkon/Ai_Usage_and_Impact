@@ -1,42 +1,151 @@
 # AI Usage & Impact Analysis: Students vs. Professionals
 
-## Overview
-This project explores how students and working professionals adopt generative AI tools across different industries, education levels, and income brackets. I used **MySQL** to clean and analyze the raw dataset, and **Power BI** to build an interactive dashboard highlighting the main trends.
+## Project Overview
+
+This project explores how students and working professionals adopt and use generative Artificial Intelligence (AI) tools across different professions, education levels, countries, and income brackets.
+
+Using **MySQL** for data cleaning and exploratory data analysis and **Microsoft Power BI** for data visualization, this project examines patterns in AI adoption, user demographics, professional backgrounds, and the economic impact associated with AI usage.
+
+The goal is to understand how AI adoption differs between students and professionals and how these groups integrate AI tools into their academic and professional activities.
 
 ---
 
-## Project Goals
-* Compare AI adoption rates, average age, and monthly income between **Students** and **Professionals**.
-* Identify the most popular **AI tools** (such as ChatGPT, Claude, Gemini, and DeepSeek) overall and across specific professions.
-* Understand the primary **purposes** for using AI in academic settings versus the workplace.
-* Examine how AI usage and income distribute across **countries** and **education levels**.
+## Project Objectives
+
+- Compare AI adoption patterns between students and working professionals.
+- Identify the most commonly used AI tools, including ChatGPT, Claude, Gemini, and DeepSeek.
+- Examine the primary purposes of AI usage across different user groups.
+- Analyze AI adoption across countries, professions, and education levels.
+- Explore relationships between user demographics, education, profession, and monthly income.
+- Present key insights through an interactive Power BI dashboard.
 
 ---
 
-## What's Inside This Repository
-* **`sql/01_data_cleaning.sql`** — The MySQL script used to remove duplicates, standardize text labels, handle missing values, and filter out extreme age and income outliers.
-* **`sql/02_exploratory_data_analysis.sql`** — The MySQL queries used to calculate summary metrics and segment AI usage by user type, profession, country, and education level.
-* **`powerbi/ai_usage_dashboard.pbix`** — The interactive Power BI report file (download and open in Power BI Desktop to explore the slicers and charts).
-* **`visuals/dashboard_overview.png`** — A high-resolution preview image of the finished dashboard for quick viewing directly on GitHub.
+## Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| MySQL | Data cleaning and exploratory data analysis |
+| Microsoft Power BI | Interactive dashboard and data visualization |
+| SQL | Data transformation, filtering, aggregation, and analysis |
+| GitHub | Project documentation and version control |
 
 ---
 
+## Repository Structure
 
-## Key Findings
-* **Students vs. Professionals:** Professionals make up **[X]%** of the cleaned dataset with an average age of **[X]** and an average monthly income of **$[X]**, while Students make up **[X]%** with an average age of **[X]**.
-* **Most Popular AI Tools:** **[Top AI Tool]** leads overall adoption at **[X]%** of total users, followed by **[Second AI Tool]** (**[X]%**) and **[Third AI Tool]** (**[X]%**).
-* **Primary Use Cases:** Students mostly use AI for **[Top Student Purpose]** (**[X]%**), whereas Professionals rely primarily on **[Top Professional Purpose]** (**[X]%**).
-* **Profession & Education Impact:** **[Top Profession]** leads all industries in AI adoption volume, and **[Top Education Level]** holders earn the highest average monthly income at **$[X]**.
-* **Geographic Distribution:** **[Top Country]** accounts for the largest share of users (**[X]%**).
+```text
+Ai_Usage_and_Impact/
+│
+├── README.md
+│
+├── sql/
+│   ├── 01_data_cleaning.sql
+│   └── sql/
+│       └── 02_exploratory_data_analysis.sql
+│
+├── powerbi/
+│   └── ai_usage_and_impact.pbix
+│
+└── visuals/
+    └── dashboard_overview.png.png
+```
+
+---
+
+## Data Cleaning & Analysis
+
+### 1. Data Cleaning
+
+Using MySQL, I performed data preparation tasks, including:
+
+- Removing duplicate records.
+- Standardizing text values and labels.
+- Handling missing values.
+- Identifying and filtering extreme age and income values.
+- Preparing a cleaned dataset for further analysis.
+
+### 2. Exploratory Data Analysis
+
+I used SQL queries to investigate:
+
+- AI adoption across students and professionals.
+- Popular AI tools and their usage patterns.
+- AI usage purposes across different user groups.
+- User distribution by country and profession.
+- Average age and monthly income.
+- Income patterns across education levels.
 
 ---
 
 ## Power BI Dashboard
-![AI Usage and Impact Dashboard](visuals/dashboard_overview.png)
 
-### Dashboard Features & Visuals
-* **Executive KPI Cards:** Summarizes total cleaned users, valid average age, and valid average monthly income at the top of the report.
-* **Interactive Slicers:** Enables dynamic filtering across the entire page by `User_Type` (Student vs. Professional), `Country`, and `Education_Level`.
-* **AI Tool & Purpose Comparisons:** Visualizes platform popularity alongside primary use cases so visitors can compare academic vs. workplace behavior at a glance.
-* **Income & Demographic Breakdowns:** Charts average monthly income across professions and education tiers to highlight economic patterns.
+The interactive Power BI dashboard provides an overview of AI adoption and its impact on students and professionals.
 
+![AI Usage and Impact Dashboard](visuals/dashboard_overview.png.png)
+
+### Dashboard Features
+
+**Executive KPI Cards**
+- Average Age
+- Maximum Age
+- Average Monthly Income
+- Maximum Monthly Income
+
+**Interactive Filters**
+- Country
+- AI Tool
+- AI Purpose
+- Gender
+- User Type
+
+**Data Visualizations**
+- Average Monthly Income by Education Level.
+- Average Age by Profession.
+
+These visualizations help explore demographic and income patterns across different education levels and professional categories.
+
+---
+
+## Key Observations
+
+The dashboard highlights several areas of analysis:
+
+- Differences in average age across professional categories.
+- Monthly income variations across education levels.
+- Demographic patterns among AI users.
+- Opportunities to compare AI adoption across countries, tools, purposes, and user types.
+
+Further quantitative conclusions can be added after validating the detailed results from the SQL analysis.
+
+---
+
+## Skills Demonstrated
+
+- SQL Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Data Transformation
+- Data Aggregation
+- Data Visualization
+- Dashboard Development
+- Analytical Thinking
+- Data Storytelling
+- GitHub Project Documentation
+
+---
+
+## Project Files
+
+- **SQL Scripts:** Contain the data cleaning and exploratory analysis queries.
+- **Power BI Report:** Contains the interactive dashboard.
+- **Dashboard Preview:** Provides a visual overview of the completed report.
+
+---
+
+## Conclusion
+
+This project demonstrates the application of SQL and Power BI in analyzing generative AI adoption among students and working professionals.
+
+By combining data preparation, exploratory analysis, and interactive visualization, the project provides insights into AI usage patterns, demographics, education, professions, and income.
+
+**Tools Used:** MySQL | Microsoft Power BI | SQL | GitHub
